@@ -13,3 +13,13 @@
 
 // # Il tuo codice
 
+
+
+const saldo = document.querySelectorAll(".in-saldo")
+saldo.forEach(book => {
+  book.classList.add("evidenziato")
+});
+console.log(saldo)
+
+const conteggio = document.getElementById("conteggio-saldi")
+conteggio.innerHTML = `Libri in saldo: ${saldo.length}`
