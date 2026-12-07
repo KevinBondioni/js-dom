@@ -19,3 +19,23 @@ const menuPizzeria = [
 
 // # Il tuo codice
 
+const pulsante = document.getElementById("pulsante-economiche")
+const lista = document.getElementById("lista-pizze")
+
+let vociMenu = ""
+
+menuPizzeria.forEach((pizza) => vociMenu += `<li>${pizza.nome} <span class="prezzo">${pizza.prezzo.toFixed(2)} €</span></li>`)
+
+function filter() {
+  vociMenu = ""
+  menuPizzeria.forEach((pizza) => {
+    if (pizza.prezzo < 7) {
+      vociMenu += `<li>${pizza.nome} <span class="prezzo">${pizza.prezzo.toFixed(2)} €</span></li>`
+    }
+    lista.innerHTML = vociMenu
+  })
+}
+
+lista.innerHTML = vociMenu
+
+pulsante.addEventListener("click", filter)
