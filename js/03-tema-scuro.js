@@ -13,3 +13,19 @@
 
 // # Il tuo codice
 
+function cambioTema() {
+  body.classList.toggle("tema-scuro")
+  if (pulsante.innerText === "Tema scuro") {
+    pulsante.innerText = "Tema chiaro"
+  }
+  else if (pulsante.innerText === "Tema chiaro") {
+    pulsante.innerText = "Tema scuro"
+  }
+}
+
+const body = document.querySelector("body")
+const pulsante = document.getElementById("pulsante-tema")
+
+pulsante.addEventListener('click', cambioTema)
+
+

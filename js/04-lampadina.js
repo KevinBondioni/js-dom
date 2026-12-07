@@ -13,3 +13,20 @@
 
 // # Il tuo codice
 
+const lampadina = document.getElementById("foto-lampadina")
+const interruttore = document.getElementById("pulsante-luce")
+
+function accendiSpegni() {
+  if (lampadina.alt === "Lampadina spenta") {
+    lampadina.src = "img/lampadina-accesa.svg"
+    lampadina.alt = "Lampadina accesa"
+    interruttore.innerText = "Spegni"
+  }
+  else if (lampadina.alt === "Lampadina accesa") {
+    lampadina.src = "img/lampadina-spenta.svg"
+    lampadina.alt = "Lampadina spenta"
+    interruttore.innerText = "Accendi"
+
+  }
+}
+interruttore.addEventListener('click', accendiSpegni)
